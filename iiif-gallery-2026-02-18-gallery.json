@@ -1,0 +1,1622 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@type": "sc:Collection",
+  "@id": "https://iiif-gallery-builder.example.org/iiif-gallery-2026-02-18",
+  "label": "iiif-gallery-2026-02-18",
+  "items": [
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~289679~90061614/manifest",
+      "label": "Plate 19, Sheet 2. Historical Development of Reclaimed Land, 1850-1958.",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~289679~90061614/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~289679~90061614/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Plate 19, Sheet 2. Historical Development of Reclaimed Land, 1850-1958.",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "U.S. Department of Commerce, Office of Area Development, Business and Defense Services Administration"
+                },
+                {
+                  "label": "Date",
+                  "value": "1959"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Plate 19, Sheet 2. Historical Development of Reclaimed Land, 1850-1958."
+                },
+                {
+                  "label": "Publisher",
+                  "value": "U.S. Department of Commerce, Office of Area Development, Business and Defense Services Administration"
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "Washington D.C."
+                },
+                {
+                  "label": "Type",
+                  "value": "Case Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "88"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "102"
+                },
+                {
+                  "label": "Scale 1",
+                  "value": "63,360"
+                },
+                {
+                  "label": "Note",
+                  "value": "Color."
+                },
+                {
+                  "label": "Reference",
+                  "value": "For the full text of the report see http://hdl.handle.net/2027/uc1.b4030153"
+                },
+                {
+                  "label": "Region",
+                  "value": "San Francisco Bay"
+                },
+                {
+                  "label": "Region",
+                  "value": "San Francisco Bay Area"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Land Development"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Land Use"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Historical"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "Plate 19, Sheet 2. Historical Development of Reclaimed Land, 1850-1958."
+                },
+                {
+                  "label": "List No",
+                  "value": "9494.030"
+                },
+                {
+                  "label": "Series No",
+                  "value": "30"
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "U.S. Government Printing Office"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "U.S. Department of Commerce, Office of Area Development, Business and Defense Services Administration"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1959"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Economic Aspects of Comprehensive Survey of San Francisco Bay and Tributaries. Future Development of the San Francisco Bay Area 1960-2020."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "Set composed of a slipbox, paperbound book, and a set of 21 folded plates prepared for the U.S. Army Corps of Engineers. This is the key document (especially Plate 21) in enlightening the organizers of the subsequent, very successful preservation campaign for San Francisco Bay and the founding of the Save the Bay Association. Basically this set shows the historical and the projected continued in-filling of the bay. Selected text and the maps are included here. This document's importance for the fate of the Bay cannot be over emphasized."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "9494.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Gov't Report Book"
+                },
+                {
+                  "label": "Pub Maps",
+                  "value": "21"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "30"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "25"
+                },
+                {
+                  "label": "Image No",
+                  "value": "9494030.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/168/9494030.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "U.S. Department of Commerce, Office of Area Development, Business and Defense Services Administration"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~289679~90061614/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~289679~90061614/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~289679~90061614",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 19404,
+                    "height": 17214
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~289679~90061614/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~289679~90061614/list/luna"
+              ],
+              "width": 19404,
+              "height": 17214
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~289679~90061614"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~271543~90045381/manifest",
+      "label": "A Cartograph of California's Picturesque Peninsula: San Mateo County.",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~271543~90045381/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~271543~90045381/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "A Cartograph of California's Picturesque Peninsula: San Mateo County.",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "White, Ruth Taylor"
+                },
+                {
+                  "label": "Date",
+                  "value": "1940"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "A Cartograph of California's Picturesque Peninsula: San Mateo County."
+                },
+                {
+                  "label": "Publisher",
+                  "value": "Chambers of Commerce (of San Mateo County cities)"
+                },
+                {
+                  "label": "Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "48"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "31"
+                },
+                {
+                  "label": "Note",
+                  "value": "Date estimated."
+                },
+                {
+                  "label": "County",
+                  "value": "San Mateo County (Calif.)"
+                },
+                {
+                  "label": "County",
+                  "value": "San Francisco County (Calif.)"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Pictorial map"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "A Cartograph of California's Picturesque Peninsula Where All the Charm and Beauty of California is Found in: San Mateo County."
+                },
+                {
+                  "label": "List No",
+                  "value": "8822.003"
+                },
+                {
+                  "label": "Page No",
+                  "value": "1/2 sheet"
+                },
+                {
+                  "label": "Series No",
+                  "value": "3"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "White, Ruth Taylor"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1940"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "An Invitation to California's San Mateo County. Limned by Ruth Taylor."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "Date estimated. Tourist brochure. Map full color."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "8822.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Pub Maps",
+                  "value": "1"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "24"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "11"
+                },
+                {
+                  "label": "Image No",
+                  "value": "8822003.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/153/8822003.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "White, Ruth Taylor"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~271543~90045381/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~271543~90045381/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~271543~90045381",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 6117,
+                    "height": 9190
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~271543~90045381/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~271543~90045381/list/luna"
+              ],
+              "width": 6117,
+              "height": 9190
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~271543~90045381"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~348343~90115906/manifest",
+      "label": "Silicon Valley.",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~348343~90115906/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~348343~90115906/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Silicon Valley.",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Mikkelsen, Thomas"
+                },
+                {
+                  "label": "Date",
+                  "value": "1990"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Silicon Valley."
+                },
+                {
+                  "label": "Publisher",
+                  "value": "Mikkelsen and Associates"
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "San Jose"
+                },
+                {
+                  "label": "Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "99"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "58"
+                },
+                {
+                  "label": "Note",
+                  "value": "Calendar for 1991."
+                },
+                {
+                  "label": "Region",
+                  "value": "Silicon Valley (Calif.)"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Silicon Valley"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Pictorial map"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "Silicon Valley. California."
+                },
+                {
+                  "label": "List No",
+                  "value": "15391.000"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Mikkelsen, Thomas"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1990"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Silicon Valley. California."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "Signed by Mikkelsen."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "15391.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "99"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "58"
+                },
+                {
+                  "label": "Image No",
+                  "value": "15391000.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/199/15391000.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=https://www.extensis.com/support/geoviewer-9 target=_blank >GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Mikkelsen, Thomas"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~348343~90115906/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~348343~90115906/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~348343~90115906",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 13423,
+                    "height": 23788
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~348343~90115906/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~348343~90115906/list/luna"
+              ],
+              "width": 13423,
+              "height": 23788
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~348343~90115906"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~299062~90070085/manifest",
+      "label": "Passage Par Terre A La Californie Decouvert par le Rev Pere Eusebe-Francois Kino",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~299062~90070085/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~299062~90070085/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Passage Par Terre A La Californie Decouvert par le Rev Pere Eusebe-Francois Kino",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Kino, Eusebio Francisco Kino (1645–1711)"
+                },
+                {
+                  "label": "Author",
+                  "value": "Duhalde, Jean Baptiste"
+                },
+                {
+                  "label": "Author",
+                  "value": "Picolo, Francesco Maria"
+                },
+                {
+                  "label": "Author",
+                  "value": "Inselin"
+                },
+                {
+                  "label": "Date",
+                  "value": "1705"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Passage Par Terre A La Californie Decouvert par le Rev Pere Eusebe-Francois Kino"
+                },
+                {
+                  "label": "Publisher",
+                  "value": "Nicolas le Clerc"
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "Paris"
+                },
+                {
+                  "label": "Type",
+                  "value": "Book Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "25"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "22"
+                },
+                {
+                  "label": "Scale 1",
+                  "value": "5,046,409"
+                },
+                {
+                  "label": "Note",
+                  "value": "Folded copper engraved map, on sheet 24.5x21.5, with 40+1 pages of explanatory text, extends south on the peninsula to Loreto and Cinaloa and north to Colorado River, showing Kino's discoveries, place names, settlements, rivers and mountains. Relief shown pictorially."
+                },
+                {
+                  "label": "Country",
+                  "value": "Mexico"
+                },
+                {
+                  "label": "State/Province",
+                  "value": "California"
+                },
+                {
+                  "label": "Region",
+                  "value": "Baja California (Mexico)"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Historical"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "Passage Par Terre A La Californie Decouvert par le Rev Pere Eusebe-Francois Kino Jesuite depuis 1698 jusqua 1701 ou l'on voit encore les Nouvelles Missions des PP. de la Compage. de Jesus. Gravee par Inseln. (to accompany) Lettres edifiantes et curieuses ecrites des missions etrangeres par quelques Missionnaires de la Compagnie de Jesus: V. Recueil. Paris, Chez Nicolas le Clerc, M. DCCv (1705). Avex approbation & privilege du Roy."
+                },
+                {
+                  "label": "List No",
+                  "value": "11561.004"
+                },
+                {
+                  "label": "Series No",
+                  "value": "4"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Kino, Eusebio Francisco Kino (1645–1711)"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Duhalde, Jean Baptiste"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Picolo, Francesco Maria"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Inselin"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1705"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Lettres edifiantes et curieuses ecrites des missions etrangeres par quelques Missionnaires de la Compagnie de Jesus: V. Recueil. Paris, Chez Nicolas le Clerc, M. DCCv (1705). Avex approbation & privilege du Roy. (with map) Passage Par Terre A La Californie Decouvert par le Rev Pere Eusebe-Francois Kino Jesuite depuis 1698 jusqua 1701 ou l'on voit encore les Nouvelles Missions des PP. de la Compage. de Jesus. Gravee par Inseln."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "7th. edition, 1884 printing of new and improved Sohr-Berghaus Hand atlas of the world. New revision by F. Handtke. Glogau. Published by Carl Flemming, printed in 1878, 1879, 1880, 1881, 1883, 1884, 1886. The 7th. comprehensive edition includes 100 chrome lithographs mostly outline, partially colored or some full colored maps, some double-sheet, includes general maps, maps of European countries, regional maps of other European countries, maps for the other continents; and regional maps for the other continents. Maps are not dated; publication year only on title page; name of cartographer on 14 out of 100 maps, name of engraver on 1 map only. Maps showing seas, bays, ports, rivers, islands, mountains, cities, townships, villages, roads, railroads, telegraph cables, forts, mines, canals etc., including explanation, legend, tables and color coded key to colonies and European possessions. Prime meridians are Ferro, Paris and Greenwich. Relief shown by hachures. Bound into half leather brown covered boards with title “Sohr-Berghaus Hand atlas der neuen Erdbeschreibung in 100 blattern.” stamped on the front cover in gold. The name of Sohr is a pseudonym, probably of the editor of the atlas, F. (Friedrich) Handtke. The famous geographer Heinrich Berghaus had made a minor contribution to the atlas back in 1847. Carl Flemming, publisher of the atlas, used this to mention Berghaus' name prominently on the atlas title page. Berghaus protested against this abuse of his name, but the atlas has kept its name of Sohr-Berghaus ever since."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "11561.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Book Map"
+                },
+                {
+                  "label": "Pub Maps",
+                  "value": "1"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "16"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "10"
+                },
+                {
+                  "label": "Image No",
+                  "value": "11561004.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/171/11561004.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Kino, Eusebio Francisco Kino (1645–1711); Duhalde, Jean Baptiste; Picolo, Francesco Maria; Inselin"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~299062~90070085/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~299062~90070085/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~299062~90070085",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 3618,
+                    "height": 4045
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~299062~90070085/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~299062~90070085/list/luna"
+              ],
+              "width": 3618,
+              "height": 4045
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~299062~90070085"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~372812~90139562/manifest",
+      "label": "Department Of The Interior General Land Office, Hon. Binger Hermann, Commissioner. State Of California. Compiled from the official Records of the General Land Office and other sources under the supervision of Harry King, C.E. Chief of the Drafting Division G.L.O. Washington, D.C. 1900. Guggenheimer, Weil & Co. Photo-Litho. Balto. Compiled by A.F. Dinsmore and R.H. Morton. Revised and Drawn by Daniel O'Hara.",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~372812~90139562/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~372812~90139562/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Department Of The Interior General Land Office, Hon. Binger Hermann, Commissioner. State Of California. Compiled from the official Records of the General Land Office and other sources under the supervision of Harry King, C.E. Chief of the Drafting Division G.L.O. Washington, D.C. 1900. Guggenheimer, Weil & Co. Photo-Litho. Balto. Compiled by A.F. Dinsmore and R.H. Morton. Revised and Drawn by Daniel O'Hara.",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "U.S. General Land Office"
+                },
+                {
+                  "label": "Date",
+                  "value": "1900"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Department Of The Interior General Land Office, Hon. Binger Hermann, Commissioner. State Of California. Compiled from the official Records of the General Land Office and other sources under the supervision of Harry King, C.E. Chief of the Drafting Division G.L.O. Washington, D.C. 1900. Guggenheimer, Weil & Co. Photo-Litho. Balto. Compiled by A.F. Dinsmore and R.H. Morton. Revised and Drawn by Daniel O'Hara."
+                },
+                {
+                  "label": "Publisher",
+                  "value": "Guggenheimer, Weil & Co. Photo-Litho."
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "Baltimore"
+                },
+                {
+                  "label": "Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "148"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "121"
+                },
+                {
+                  "label": "Scale 1",
+                  "value": "760,320"
+                },
+                {
+                  "label": "State/Province",
+                  "value": "California"
+                },
+                {
+                  "label": "Subject",
+                  "value": "U.S. Public Survey"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "Department Of The Interior General Land Office, Hon. Binger Hermann, Commissioner. State Of California. Compiled from the official Records of the General Land Office and other sources under the supervision of Harry King, C.E. Chief of the Drafting Division G.L.O. Washington, D.C. 1900. Guggenheimer, Weil & Co. Photo-Litho. Balto. Compiled by A.F. Dinsmore and R.H. Morton. Revised and Drawn by Daniel O'Hara."
+                },
+                {
+                  "label": "List No",
+                  "value": "3681.000"
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "Dinsmore, A.F."
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "Morton, R.H."
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "O'Hara, Daniel"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "U.S. General Land Office"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1900"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Department Of The Interior General Land Office, Hon. Binger Hermann, Commissioner. State Of California. Compiled from the official Records of the General Land Office and other sources under the supervision of Harry King, C.E. Chief of the Drafting Division G.L.O. Washington, D.C. 1900. Guggenheimer, Weil & Co. Photo-Litho. Balto. Compiled by A.F. Dinsmore and R.H. Morton. Revised and Drawn by Daniel O'Hara."
+                },
+                {
+                  "label": "Pub Reference",
+                  "value": "Kelsay p 151."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "Large two sheet map of the state printed in color. Probably the largest GLO state map made. See the 1907 black and white edition on the same scale. With printed color."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "3681.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "146"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "121"
+                },
+                {
+                  "label": "Image No",
+                  "value": "3681000.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/218/3681000.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=https://www.extensis.com/support/geoviewer-9 target=_blank >GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "U.S. General Land Office"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~372812~90139562/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~372812~90139562/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~372812~90139562",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 23020,
+                    "height": 27319
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~372812~90139562/canvas/c1"
+                }
+              ],
+              "width": 23020,
+              "height": 27319
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~372812~90139562"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~284997~90057463/manifest",
+      "label": "Text and View: In the High Sierra.",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~284997~90057463/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~284997~90057463/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Text and View: In the High Sierra.",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Atchison, Topeka and Santa Fe Railway Co."
+                },
+                {
+                  "label": "Date",
+                  "value": "1935"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Text and View: In the High Sierra."
+                },
+                {
+                  "label": "Publisher",
+                  "value": "The Atchison, Topeka and Santa Fe Railway Co."
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "(Chicago)"
+                },
+                {
+                  "label": "Type",
+                  "value": "Text Page"
+                },
+                {
+                  "label": "Type",
+                  "value": "View"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "24"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "41"
+                },
+                {
+                  "label": "Note",
+                  "value": "Two page (four panel) spread."
+                },
+                {
+                  "label": "Full Title",
+                  "value": "(Text and View Page) In the High Sierra."
+                },
+                {
+                  "label": "List No",
+                  "value": "12045.022"
+                },
+                {
+                  "label": "Page No",
+                  "value": "83-86"
+                },
+                {
+                  "label": "Series No",
+                  "value": "22"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Atchison, Topeka and Santa Fe Railway Co."
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1935"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "California Picture Book. February 1935. Sante Fe."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "Lengthy, lavishly illustrated promotional brochure. Staple bound. Pastel washes printed on black and white images."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "12045.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Guide Book"
+                },
+                {
+                  "label": "Pub Maps",
+                  "value": "2"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "24"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "11"
+                },
+                {
+                  "label": "Image No",
+                  "value": "12045022.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/162/12045022.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Atchison, Topeka and Santa Fe Railway Co."
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~284997~90057463/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~284997~90057463/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~284997~90057463",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 9987,
+                    "height": 5681
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~284997~90057463/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~284997~90057463/list/luna"
+              ],
+              "width": 9987,
+              "height": 5681
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~284997~90057463"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~352822~90119920/manifest",
+      "label": "Tourist Map of Union Pacific and Connecting Lines",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~352822~90119920/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~352822~90119920/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Tourist Map of Union Pacific and Connecting Lines",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Union Pacific Railway Company. Passenger Department"
+                },
+                {
+                  "label": "Author",
+                  "value": "Rand McNally & Co."
+                },
+                {
+                  "label": "Date",
+                  "value": "1888"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Tourist Map of Union Pacific and Connecting Lines"
+                },
+                {
+                  "label": "Publisher",
+                  "value": "Rand McNally & Co."
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "Chicago, Ill."
+                },
+                {
+                  "label": "Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "20"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "60"
+                },
+                {
+                  "label": "Scale 1",
+                  "value": "None shown"
+                },
+                {
+                  "label": "Note",
+                  "value": "Pictorial folded map inserted loose in the accompanying guide book. 33 pages with information on places of interest in the state for the tourists, including 2 pages of advertisements and black and white photos. Map shows Union Pacific and connecting routes from Omaha and Kansas City to the west coast Los Angeles in the south and Seattle in the north. Includes profile of the comparative heights of the mountains from San Francisco to Omaha and inset \"Map of the loop\". The route shown in red. Includes vignettes showing places of interest, mining, agricultural products and livestock. Relief shown pictorially and by hachures."
+                },
+                {
+                  "label": "State/Province",
+                  "value": "U.S. West"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Railroad"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Pictorial map"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Data Visualization"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "Tourist Map of Union Pacific and Connecting Lines. (to accompany) Sights and Scenes in California for the Tourists. Complement of the Passenger Department, Union Pacific Ry. Omaha, Neb. Rand McNally & co., Printers, Chicago. Copyright, 1888, by J. S. Tebbets, General Passenger Agent, Union Pacific Ry, Omaha, Neb. (cover title) California. Sights and Scenes for the Tourist."
+                },
+                {
+                  "label": "List No",
+                  "value": "11904.020"
+                },
+                {
+                  "label": "Series No",
+                  "value": "20"
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "Tebbets, J.S."
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Union Pacific Railway Company. Passenger Department"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Rand McNally & Co."
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1888"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Sights and Scenes in California for the Tourists. Complement of the Passenger Department, Union Pacific Ry. Omaha, Neb. Rand McNally & co., Printers, Chicago. Copyright, 1888, by J. S. Tebbets, General Passenger Agent, Union Pacific Ry, Omaha, Neb. (with) Tourist Map of Union Pacific and Connecting Lines. (cover title) California. Sights and Scenes for the Tourist."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "See note field above."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "11904.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Guide Book"
+                },
+                {
+                  "label": "Pub Maps",
+                  "value": "1"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "22"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "10"
+                },
+                {
+                  "label": "Image No",
+                  "value": "11904020.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/205/11904020.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=https://www.extensis.com/support/geoviewer-9 target=_blank >GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Union Pacific Railway Company. Passenger Department; Rand McNally & Co."
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~352822~90119920/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~352822~90119920/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~352822~90119920",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 12312,
+                    "height": 4310
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~352822~90119920/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~352822~90119920/list/luna"
+              ],
+              "width": 12312,
+              "height": 4310
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~352822~90119920"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~223972~5506299/manifest",
+      "label": "Map Of The Route Of The Southern Continental Rail Road",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~223972~5506299/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~223972~5506299/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Map Of The Route Of The Southern Continental Rail Road",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Palmer, William. J."
+                },
+                {
+                  "label": "Date",
+                  "value": "1869"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Map Of The Route Of The Southern Continental Rail Road"
+                },
+                {
+                  "label": "Publisher",
+                  "value": "J.F. Gedney Lith."
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "Washington"
+                },
+                {
+                  "label": "Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "76"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "95"
+                },
+                {
+                  "label": "Scale 1",
+                  "value": "3,800,000"
+                },
+                {
+                  "label": "Note",
+                  "value": "Removed from Palmer's 1869 \"Report of Surveys...for a route extending the Kansas Pacific Railway to the Pacific Ocean.\" Palmer used an exact copy Keeler's 1868 reduced scale edition of his National Map of the United States without credit in this first issue although Palmer's map adds much material along the line of the proposed southern continental route, especially in the Grand Canyon; in fact, this map is best known as the first map to use the name \"Grand Canyon\" of the Colorado. The Kansas Pacific had dreams of extending their line to California, as shown on this map, but it never happened. The map shows the routes of the Northern Pacific, the Union and Central Pacific, and the Southern Route. Ms color red and blue lines have been drawn on the various routes, adding an additional route from Centreville, Nevada, to Portland, Oregon (probably following Dodge's proposals - see his report). The main Kansas Pacific line has at least sixteen proposed branches! There is a later issue of this map that credits Keeler as a source (see our copy)."
+                },
+                {
+                  "label": "Reference",
+                  "value": "Wheat 1206; cf Howes P54 (Report of Surveys...)."
+                },
+                {
+                  "label": "State/Province",
+                  "value": "U.S. Mid West"
+                },
+                {
+                  "label": "State/Province",
+                  "value": "U.S. West"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Railroad"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "Map Of The Route Of The Southern Continental R.R. With Connections From Kansas City Mo. Ft. Smith Ark. And Shreveport La. Giving a general View of the Recent Surveys of the Kansas Pacific Railway Co, across the Continent Made in 1867 & 1868 under the direction of Gen. Wm. J. Palmer. On the routes of the 32nd and 35th Parallels. J.F Gedney Lith, Washington, D.C."
+                },
+                {
+                  "label": "List No",
+                  "value": "3725.000"
+                },
+                {
+                  "label": "Series No",
+                  "value": "1"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Palmer, William. J."
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1869"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Map Of The Route Of The Southern Continental R.R. With Connections From Kansas City Mo. Ft. Smith Ark. And Shreveport La. Giving a general View of the Recent Surveys of the Kansas Pacific Railway Co, across the Continent Made in 1867 & 1968 under the direction of Gen. Wm. J. Palmer. On the routes of the 32nd and 35th Parallels. J.F Gedney Lith, Washington, D.C."
+                },
+                {
+                  "label": "Pub Reference",
+                  "value": "Wheat 1206; cf Howes P54 (Report of Surveys...)."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "Removed from Palmer's 1869 \"Report of Surveys...for a route extending the Kansas Pacific Railway to the Pacific Ocean.\" Palmer used an exact copy Keeler's 1868 reduced scale edition of his National Map of the United States without credit in this first issue although Palmer's map adds much material along the line of the proposed southern continental route, especially in the Grand Canyon; in fact, this map is best known as the first map to use the name \"Grand Canyon\" of the Colorado. The Kansas Pacific had dreams of extending their line to California, as shown on this map, but it never happened. The map shows the routes of the Northern Pacific, the Union and Central Pacific, and the Southern Route. Ms color red and blue lines have been drawn on the various routes, adding an additional route from Centreville, Nevada, to Portland, Oregon (probably following Dodge's proposals - see his report). The main Kansas Pacific line has at least sixteen proposed branches! There is a later issue of this map that credits Keeler as a source (see our copy). Relief shown by hachures."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "3725.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "76"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "95"
+                },
+                {
+                  "label": "Image No",
+                  "value": "3725000"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/D5005/3725000.sid target=_blank>Full Image Download in MrSID Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Palmer, William. J."
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~223972~5506299/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~223972~5506299/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~223972~5506299",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 12042,
+                    "height": 9645
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~223972~5506299/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~223972~5506299/list/luna"
+              ],
+              "width": 12042,
+              "height": 9645
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~223972~5506299"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~306147~90076472/manifest",
+      "label": "Text: The Northern Pacific Railroad, and the Country it Traverses",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~306147~90076472/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~306147~90076472/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Text: The Northern Pacific Railroad, and the Country it Traverses",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Northern Pacific Rairoad company"
+                },
+                {
+                  "label": "Date",
+                  "value": "1886"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Text: The Northern Pacific Railroad, and the Country it Traverses"
+                },
+                {
+                  "label": "Publisher",
+                  "value": "Rand McNally & Co."
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "Chicago, Ill."
+                },
+                {
+                  "label": "Type",
+                  "value": "Text Page"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "40"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "80"
+                },
+                {
+                  "label": "Note",
+                  "value": "Map of the Northern Pacific Rail Road on sheet 40x81, folded into pictorial self wrappers 21x10. Map extends from Lake Superior, Chicago and St. Louis showing the route of the Northern Pacific to Portland and Tacoma in red, with rail connections to Seattle, by the Oregon and California Railroad to the Oregon state line and by the Oregon Pacific Railway Coast Steamship to San Francisco. Map shows state boundaries, provincial and some county boundaries, railroads, cities and towns, drainage, harbors, rivers and mountains. A large inset map shows extensive railway connections in the North East United States. Relief shown by hachures and form lines. On verso, eight panels tourist information, describe \"The Northern Pacific Railroad, and the Country it Traverses\", the other panels shows listings of rates and timetables. Railway agents stamp lightly visible on covers. Notes: Chas. B. Lamborn, Land Commissioner. Chas. S. Fee. Gen'l Pass'r. and ticket agent."
+                },
+                {
+                  "label": "Subject",
+                  "value": "Railroad"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "(Text Page to) Map of the Northern Pacific Rail Road and Connections. (cover title) The Northern Pacific RR. The Dining Car Route between the East and Pacific Coast. Rand McNally & Co., printers and engravers, Chicago. (on recto of cover) Northern Pacific Railroad. Between the east and Portland Ore. and Puget Sound Points. St. Paul, Minn. April-May, 1886."
+                },
+                {
+                  "label": "List No",
+                  "value": "11902.002"
+                },
+                {
+                  "label": "Series No",
+                  "value": "2"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Northern Pacific Rairoad Compay"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1886"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Map of the Northern Pacific Rail Road and Connections. (cover title) The Northern Pacific RR. The Dining Car Route between the East and Pacific Coast. Rand McNally & Co., printers and engravers, Chicago. (on recto of cover) Northern Pacific Railroad. Between the east and Portland Ore. and Puget Sound Points. St. Paul, Minn. April-May, 1886."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "See note field above."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "11902.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Timetable Map"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "21"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "10"
+                },
+                {
+                  "label": "Image No",
+                  "value": "11902002.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/179/11902002.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Northern Pacific Rairoad company"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~306147~90076472/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~306147~90076472/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~306147~90076472",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 19526,
+                    "height": 9715
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~306147~90076472/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~306147~90076472/list/luna"
+              ],
+              "width": 19526,
+              "height": 9715
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306147~90076472"
+    }
+  ]
+}
